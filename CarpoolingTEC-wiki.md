@@ -26,18 +26,41 @@
 
 #### Features
 
+1. Registro por facebook (US#1)
+2. Leer código de barras del carnet de estudiante (US#2)
+3. Seleccionar ubicación de residencia del estudiante (US#3)
+4. Habilitar servicio de carpooling (US#4)
+5. Mostrar tiempo de espera restante (US#5)
+6. Mostrar desplazamiento del conductor en tiempo real al estudiante(US#5)
+7. Calificar al conductor (US#6)
+8. Mostrar calificación promedio del estudiante (US#7)
+9. Notificar al estudiante cuando ha sido añadido como amigo (US#8)
+10. Mostrar lista de conductores amigos (US#9)
+11. Registro por LinkedIn (US#10)
+12. Leer código de barras del carnet del conductor (US#11)
+13. Seleccionar ubicación de residencia del conductor (US#12)
+14. Agregar amigos (US#13)
+15. Mostrar ruta en el mapa (US#14)
+16. Mostrar desplazamiento en tiempo real al conductor (US#14)
+17. Recibir cantidad de espacios disponibles en el vehículo (US#15)
+18. Recibir modalidad de viaje escogida por el conductor (US#15)
+19. Mostrar tiempo estimado de llegada a la universidad (US#16)
+20. Calificar a los estudiantes (US#17)
+21. Mostrar calificación promedio del conductor (US#18)
+22. Mostrar lista de estudiantes amigos (US#19)
+
 ------
 
 #### Descomposición en tareas
 
 US#1
 
-- Buscar una biblioteca que pueda verificar con la base de datos de Facebook, la cuenta de un usuario y que la aplicación le permita registrarse de esta forma .
+- Buscar e implementar una biblioteca que pueda verificar con la base de datos de Facebook, la cuenta de un usuario y que la aplicación le permita registrarse de esta forma .
 - Establecer que un requisito antes de poder acceder a las funcionalidades de la aplicación  sea registrarse, esto involucra el espacio en blanco para escribir la cuenta y el botón de “Sign in”.
 
 US#2
 
-- Buscar biblioteca que permita que desde la aplicación se pueda leer código de barras.
+- Buscar e implementar biblioteca que permita que desde la aplicación se pueda leer código de barras.
 - Registrar la información obtenida a partir del código de barras, en el servidor de XML.
 
 US#3
@@ -78,7 +101,7 @@ US#9
 
 US#10
 
-- Buscar una biblioteca que pueda verificar con la base de datos de LinkedIn, la cuenta de un usuario y que la aplicación le permita registrarse de esta forma.
+- Buscar e implementar una biblioteca que pueda verificar con la base de datos de LinkedIn, la cuenta de un usuario y que la aplicación le permita registrarse de esta forma.
 - Establecer que un requisito antes de poder acceder a las funcionalidades de la aplicación  sea registrarse, esto involucra el espacio en blanco para escribir la cuenta y el botón de “Sign in”.
 
 US#11
