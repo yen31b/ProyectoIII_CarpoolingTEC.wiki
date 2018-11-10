@@ -179,7 +179,10 @@ US#19
 
 #### Bitácora
 
-| Actividad                                                | Fecha     |
-| -------------------------------------------------------- | --------- |
-| Historias de usuario                                     | 2/11/2018 |
-| Historias de usuario, descomposición en tareas, features | 3/11/2018 |
+#### 
+
+| Actividad                                                | Fecha      |
+| -------------------------------------------------------- | ---------- |
+| Historias de usuario                                     | 2/11/2018  |
+| Historias de usuario, descomposición en tareas, features | 3/11/2018  |
+| Project Management                                       | 10/11/2018 |
