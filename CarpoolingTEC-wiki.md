@@ -203,7 +203,7 @@ Se utilizó las matriz para colocar de forma gráfica los diferentes puntos que 
 
 Grafos:
 
-Se utlizó los grafos para varias funciones, primero almacenar los supuestos lugares del mapa en el grafo, así como rutas entre cada lugar, es importante recalcar que se implementó un grafo pesado dirigido, es decir, cada una de las aristas de este grafo tiene un peso asignado de manera aleatoria. 
+Se utlizó los grafos para varias funciones, primero almacenar los supuestos lugares del mapa en el grafo, así como rutas entre cada lugar, es importante recalcar que se implementó un grafo pesado dirigido, es decir, cada una de las aristas de este grafo tiene un peso asignado de manera aleatoria. Además basado en estos pesos, se utilizó el algoritmo de Dijkstra para obtener la ruta más corta, entre un punto de origen y el TEC. 
 
 ------
 
