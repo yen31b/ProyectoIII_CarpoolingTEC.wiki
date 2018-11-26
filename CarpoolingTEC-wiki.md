@@ -155,18 +155,34 @@ US#19
 
 #### Diagrama de clases
 
+![](https://github.com/yen31b/ProyectoIII_CarpoolingTEC/blob/master/Diagramas/classDiagram.PNG)
+**Figura 1. Diagrama de clases**
+
 ------
 
 #### Diagrama de componentes
-
+![](https://github.com/yen31b/ProyectoIII_CarpoolingTEC/blob/master/Diagramas/componentDiagram.PNG)
+**Figura 2. Diagrama de componentes**
 ------
 
 #### Diagrama de secuencia
+https://github.com/yen31b/ProyectoIII_CarpoolingTEC/blob/master/Diagramas/DS1.PNG
+**Figura 3. Diagrama de Secuencia US#1**
 
+![](https://github.com/yen31b/ProyectoIII_CarpoolingTEC/blob/master/Diagramas/DS2.PNG)
+**Figura 4. Diagrama de Secuencia US#2**
+
+https://github.com/yen31b/ProyectoIII_CarpoolingTEC/blob/master/Diagramas/DS13.PNG
+**Figura 5. Diagrama de Secuencia US#13**
+
+https://github.com/yen31b/ProyectoIII_CarpoolingTEC/blob/master/Diagramas/DS14.PNG
+**Figura 6. Diagrama de Secuencia US#14**
 ------
 
 #### Diagrama de arquitectura
 
+![](https://github.com/yen31b/ProyectoIII_CarpoolingTEC/blob/master/Diagramas/arquitectura.PNG)
+**Figura 7. Diagrama de arquitectura**
 ------
 
 #### Descripción de las estructuras de datos desarrolladas
