@@ -195,13 +195,15 @@ US#19
 #### Descripción de las estructuras de datos desarrolladas
 ArrayList:
 
-Se utilizó para poder acceder a datos de manera rápida tales como las posiciones en pixeles del eje x y eje y de la images del carro que se desplaza así como la ruta escogida como la más corta. También se utlizó para enlazar mediante un algoritmo los vértices del grafo, que cada vértice es un string
+Se utilizó para poder acceder y guardar  datos de manera rápida tales como las posiciones en pixeles del eje x y eje y de la imágenes del carro que se desplaza así como la ruta escogida como la más corta. También se utlizó para enlazar mediante un algoritmo los vértices del grafo, que cada vértice es un string, por ende se creó arraylist de strings.
 
 Matriz:
 
 Se utilizó las matriz para colocar de forma gráfica los diferentes puntos que conforman los vértices de cada grafo, mediante una fórmula que toma en cuenta la fila o columna, y asigna un tamaño que ocupa en fila y columna en la pantalla del celular, esto se hace se forma aleatoria para que cada vez que se inicie la app genere un mapa nuevo. 
 
 Grafos:
+
+Se utlizó los grafos para varias funciones, primero almacenar los supuestos lugares del mapa en el grafo, así como rutas entre cada lugar, es importante recalcar que se implementó un grafo pesado dirigido, es decir, cada una de las aristas de este grafo tiene un peso asignado de manera aleatoria. 
 
 ------
 
