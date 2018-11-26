@@ -219,4 +219,9 @@ Se utlizó los grafos para varias funciones, primero almacenar los supuestos lug
 | -------------------------------------------------------- | ---------- |
 | Historias de usuario                                     | 2/11/2018  |
 | Historias de usuario, descomposición en tareas, features | 3/11/2018  |
-| Project Management                                       | 10/11/2018 |
+| Wiki                                                     | 10/11/2018 |
+| Creación de issues                                       | 10/11/2018 |
+| Creación de project management                           | 10/11/2018 |
+| Diagrama de clases                                       | 11/11/2018 |
+| Diagrama de secuencia, componentes, arquitectura         | 15/11/2018 |
+| Cambios a la wiki                                        | 25/10/2018 |
