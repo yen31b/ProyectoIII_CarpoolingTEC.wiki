@@ -208,6 +208,14 @@ Se utlizó los grafos para varias funciones, primero almacenar los supuestos lug
 ------
 
 #### Descripción de los algoritmos desarrollados
+changePos():
+
+Este algoritmo se encarga de mover la imagen del carro  por cada ubicación que forma parte de la ruta más corta de un punto al TEC, la ruta más corta obtenida a partir del algoritmo Dijkstra, gracias a la librería esta se puede obtener en formato de una lista, entonces separamos en posiciones en X y en Y, entonces movemos la imagen del carro con un for hasta que llegue a la primera posición de la lista, y con un for continúa a las siguiente. 
+
+createGraph():
+
+En este algorimo se crea dos listas leyendo una fila y la siguiente fila de esta manera se crean aristas entre cada dato de esas listas, asignando un peso entre cada vértice de forma aleatoria.
+
 
 ------
 
